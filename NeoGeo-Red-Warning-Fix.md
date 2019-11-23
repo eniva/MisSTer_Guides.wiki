@@ -6,9 +6,13 @@ Without discussing the advantages of playing on the arcade version, let's go str
 Sadly, you have to do this for every Neo Geo game you have this problem with. Not all Neo Geo games have this problem, but some do like Metal Slug 2.
 Once this step is taken for your game, it does not need to be setup again.
 
-**Why do you need this?**
+**Why do we need this?**
+
 There is a bad workaround where you can set the AES on the OSD and set to MVS via UNIBIOS. You cannot save your DIP switch settings with this (stuff like blood violence and difficulty changes).
 With this fix, you will be able to do that, and keep those settings forever!
+AS an added bonus, the drug warning screen will no longer display corrupted because drugs are bad!
+
+
 
 Please note that you need to follow these steps very carefully. If not, you have to do this from step one all over again.
 
