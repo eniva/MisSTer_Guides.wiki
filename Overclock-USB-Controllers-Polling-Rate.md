@@ -37,7 +37,7 @@ If you put it too high (e.g. 64), a lot of controllers will just work at their d
 
 When changing this file, please make sure there is a new empty line. **The file MUST use UNIX ending!**
 
-You must reboot MiSTer for the changes to take effect.
+You must reboot MiSTer for changes to take effect.
 
 ### Procedure
 1. Place **zImage_dtb** & **u-boot.txt** from the zip in your SD card's "**linux**" folder. Full path is "/media/fat/linux".
