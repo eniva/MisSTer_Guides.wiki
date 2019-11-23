@@ -21,7 +21,7 @@ You do not need to download this if you have downloaded the beta build above.
 ### Contents of u-boot.txt
 `v=loglevel=4 usbhid.jspoll=1 xpad.cpoll=1`
 
-`loglevel` You can set this to 9 to get debugging messages with `dmesg` command via SSH. When you connect your controller, it will show you what polling rate was applied to your controller.
+`loglevel` You can set this to 9 to get debugging messages with `dmesg` command via SSH. When you connect your controller, type that command to see what polling rate was applied to your controller.
 4 is default.
 
 `usbhid.jspoll` is interval for USB HID controllers, usually DirectInput.
