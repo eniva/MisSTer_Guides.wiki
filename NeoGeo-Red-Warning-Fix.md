@@ -1,7 +1,7 @@
 # NEO・GEO: Red Warning Fix
-If you get a _RED WARNING SCREEN OF DOOM_ on MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade). 
+If you get the notorious _RED WARNING SCREEN OF DOOM_ on MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade). 
 
-Without discussing the advantages of playing on the arcade version, let's go straight to how to get around this fix.
+Without discussing the advantages of playing on the arcade version, let's go straight to how to get around this doom.
 
 Sadly, you have to do this for every Neo Geo game you have this problem with. Not all Neo Geo games have this problem, but some do like Metal Slug 2.
 Once you are done, however, you do not to have to do this ever for that game! Hooray!
