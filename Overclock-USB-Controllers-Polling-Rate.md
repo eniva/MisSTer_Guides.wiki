@@ -36,7 +36,7 @@ You do not need to download this if you have downloaded the beta build above.
 `btusb.bpoll` is interval for Bluetooth controllers.
 * 0 is default: uses the requested value from the controller. 
 * 1 is recommended, but if you ever encounter any issues, try higher integer values. This shouldn't go above 8. 
-_This value is **not implemented yet**, but coming soon. It is normal to not have this in your u-boot.txt as of now._
+* _This value is **not implemented yet**, but coming soon. It is normal to not have this in your u-boot.txt as of now._
 
 If you put it too high (e.g. 64), a lot of controllers will just work at their default interval.
 
