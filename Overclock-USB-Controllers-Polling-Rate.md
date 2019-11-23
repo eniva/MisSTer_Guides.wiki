@@ -27,15 +27,17 @@ You do not need to download this if you have downloaded the beta build above.
 `usbhid.jspoll` is interval for USB HID controllers, usually DirectInput.
 0 is default: uses the requested value from the controller. 
 * 0 is default: uses the requested value from the controller. 
-* Sane range is 1 ~ 8. Integer (0 ~ 254)
+* 1 is recommended, but if you ever encounter any issues, try higher integer values. This shouldn't go above 8. 
 
 `xpad.cpolll` is interval for USB XInput controllers. Most popular controllers use this. There is no practical difference here. XInput is for Microsoft's Xbox consoles and PC.
 * 0 is default: uses the requested value from the controller. 
-* Sane range is 1 ~ 8. Integer (0 ~ 254)
+* 1 is recommended, but if you ever encounter any issues, try higher integer values. This shouldn't go above 8. 
 
 If you put it too high (e.g. 64), a lot of controllers will just work at their default interval.
 
 When changing this file, please make sure there is a new empty line. **The file MUST use UNIX ending!**
+
+You must reboot MiSTer for the changes to take effect.
 
 ### Procedure
 1. Place **zImage_dtb** & **u-boot.txt** from the zip in your SD card's "**linux**" folder. Full path is "/media/fat/linux".
