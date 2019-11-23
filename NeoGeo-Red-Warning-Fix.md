@@ -1,5 +1,5 @@
 # NEO・GEO: Red Warning Fix
-If you get the notorious _RED WARNING SCREEN OF DOOM_ on the MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade). 
+If you get the notorious _RED WARNING SCREEN OF DOOM_ on the MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade).
 
 Without discussing the advantages of playing on the arcade version, let's go straight to how to get around this doom.
 
@@ -13,7 +13,13 @@ There is a bad workaround where you can set the AES on the OSD and set to MVS vi
 With this fix, you will be able to do that, and keep those settings forever!
 AS an added bonus, the drug warning screen will no longer display corrupted because drugs are bad!
 
+### HUGE DOWNSIDE OF THIS FIX
+I've discovered it recently that **Pulstar won't work with this**. There might be more. So, if like that game just like me, you might have to be forced to use the older workaround.
+I'm in the process of finding a fix as it would be as simple as finding the right memory address, but no promises.
+
 Please note that you need to follow these steps very carefully. If not, you have to do this from step one all over again.
+
+### STEPS FOR THE FIX
 
 **Prerequisites**
 1. Make sure you do not have anything saved for the game. If you do, you have to delete it on your SD (saves/NEOGEO/<romname>.sav).
