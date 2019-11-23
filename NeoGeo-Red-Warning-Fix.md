@@ -13,10 +13,6 @@ There is a bad workaround where you can set the AES on the OSD and set to MVS vi
 With this fix, you will be able to do that, and keep those settings forever!
 AS an added bonus, the drug warning screen will no longer display corrupted because drugs are bad!
 
-### HUGE DOWNSIDE OF THIS FIX
-I've discovered it recently that **Pulstar won't work with this**. There might be more. So, if like that game just like me, you might have to be forced to use the older workaround.
-I'm in the process of finding a fix as it would be as simple as finding the right memory address, but no promises.
-
 Please note that you need to follow these steps very carefully. If not, you have to do this from step one all over again.
 
 ### STEPS FOR THE FIX
@@ -37,7 +33,7 @@ After everything is cleared, make sure you boot up the NeoGeo core from another 
 4. Now load your game, but make sure you're **holding down A + B + C**.
 5. When you first boot your game (no saves), if you held the buttons down correctly, it should enter, what's known as "GENERAL BIOS" mode. To verify this, on the bottom right it should say "**[MV-1x]**". If not, your save wasn't deleted properly or the System Type was not set properly.
 6. Go to "GENERAL BIOS SETTINGS".
-7. Set "**Enable Arcade Protect**" on so it stays checked.
+7. Set "**Enable Arcade Protect**" on so it stays **CHECKED**. _This setting should be OFF for some games like **Pulstar**. You will be reminded again at the last step._
 8. Open the MiSTer OSD menu and set "**DIP:SETTINGS:**" to "**ON**". Close the OSD.
 9. Press C to Exit the UNIBIOS setting.
 10. Now you should be at another BIOS SETTING. Go to "**SETTING UP THE SOFT DIP**" and then choose "**SLOT1 <game name>**".
@@ -51,5 +47,6 @@ After everything is cleared, make sure you boot up the NeoGeo core from another 
 18. Press **C** to Exit the "In-Game Menu".
 19. Open the MiSTer OSD menu again, and "**SAVE MEMORY CARD**" to save all of this hard work. Pew.
 20. Congratulations! You will never see that stupid red warning again and keep your DIP settings.
+21. If you still get the warning screen, delete your save file for the game and start from the beginning, but **SKIP step 6 & 7**.
 
 Enjoy!
