@@ -7,6 +7,7 @@ Here's a well-sampled test result of default polling vs. overclocked polling:
 _(test and graph provided by jorge)_
 
 The changes to make this possible has been accepted in the official repo of MiSTer, but the build hasn't hit the release so you need the beta build: 
+
 [[DOWNLOAD]](https://cdn.discordapp.com/attachments/626056221786374154/647217506611625994/zImage_pollingrateawesomeness2.zip)
 (this will be removed when the updater gets a new build).
 
@@ -14,6 +15,7 @@ The regular interval for USB controllers is usually 4 ~ 8ms. On this black magic
 
 ### Download the parameter changer
 You do not need to download this if you have downloaded the beta build above.
+
 [[DOWNLOAD: u-boot.txt]](https://github.com/eniva/MisSTer_Guides/blob/master/u-boot.txt)
 
 ### Contents of u-boot.txt
