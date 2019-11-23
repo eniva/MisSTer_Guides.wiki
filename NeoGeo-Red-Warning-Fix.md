@@ -1,5 +1,5 @@
 # NEO・GEO: Red Warning Fix
-If you get the notorious _RED WARNING SCREEN OF DOOM_ on MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade). 
+If you get the notorious _RED WARNING SCREEN OF DOOM_ on the MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade). 
 
 Without discussing the advantages of playing on the arcade version, let's go straight to how to get around this doom.
 
@@ -27,7 +27,7 @@ After everything is cleared, make sure you boot up the NeoGeo core from another 
 **Procedure**
 1. Boot up that awesome NeoGeo core. Do not load any ROMs!
 2. Make sure your controller is mapped for this core.
-3. In the the MiSTer OSD menu, set System Type to "**ARCADE(MVS)**", and BIOS to "**UNIBIOS**".
+3. In the MiSTer OSD menu, set System Type to "**ARCADE(MVS)**", and BIOS to "**UNIBIOS**".
 4. Now load your game, but make sure you're **holding down A + B + C**.
 5. When you first boot your game (no saves), if you held the buttons down correctly, it should enter, what's known as "GENERAL BIOS" mode. To verify this, on the bottom right it should say "**[MV-1x]**". If not, your save wasn't deleted properly or the System Type was not set properly.
 6. Go to "GENERAL BIOS SETTINGS".
@@ -42,7 +42,7 @@ After everything is cleared, make sure you boot up the NeoGeo core from another 
 15. Change the value to "0x00 **0x3A001D**", then move your highlighting cursor (white) to the right until "**PATCH**" **turns white**. Press **C** to EXIT.
 16. Select "**PATCH MEMORY**" again.
 17. This time, change the value to "0x00 **0xD00101**", then move to right again until "PATCH" turns white. Press **C** to EXIT.
-18. Press **C** to Exit.
+18. Press **C** to Exit the "In-Game Menu".
 19. Open the MiSTer OSD menu again, and "**SAVE MEMORY CARD**" to save all of this hard work. Pew.
 20. Congratulations! You will never see that stupid red warning again and keep your DIP settings.
 
