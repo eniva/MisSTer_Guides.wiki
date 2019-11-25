@@ -10,6 +10,8 @@
 
 ***
 
+### ORIGINAL GUIDE (for archive purposes):
+
 If you get the notorious _RED WARNING SCREEN OF DOOM_ on the MiSTer Neo Geo core, it's likely that you are trying to use MVS (Arcade).
 
 Without discussing the advantages of playing on the arcade version, let's go straight to how to get around this doom.
