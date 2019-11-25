@@ -4,7 +4,7 @@ Index
 * [MiSTer Wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki)
 
 Setup
-* [File Management])(https://github.com/eniva/MisSTer_Guides/wiki/File-Management)
+* [File Management](https://github.com/eniva/MisSTer_Guides/wiki/File-Management)
 
 Fixes
 * [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
