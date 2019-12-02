@@ -41,7 +41,7 @@ Enhanced4Way provides the core developer how certain inputs should be handled. T
 * **Favor Vertical** - Only lets the vertical inputs through, zeroing the horizontal movement.
 
 
-### Implementation
+## Implementation
 
 For users, you cannot use this unless the developer of the core implements it.
 
