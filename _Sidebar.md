@@ -6,6 +6,9 @@ Index
 Setup
 * [File Transfer](https://github.com/eniva/MisSTer_Guides/wiki/File-Transfer-&-Management)
 
+Development
+* [Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
+
 Fixes
 * [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
 
