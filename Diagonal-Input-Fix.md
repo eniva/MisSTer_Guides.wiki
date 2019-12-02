@@ -1,4 +1,4 @@
-# Enhanced4Way Module: Diagonal fix for 4-way systems
+# Enhanced4Way Module for 4-way systems
 
 Many old systems like the arcade Pacman and Donkey Kong were designed with only 4-way (up down left right) inputs in mind. Diagonal inputs did not exist on their systems so they never had to decide how they should be processed.
 
