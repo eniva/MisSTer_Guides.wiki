@@ -36,6 +36,7 @@ Enhanced4Way provides the core developer how certain inputs should be handled. T
 * **Force Down-Right** - Most SOCD cleaners force this to neutral. *This can be set for horizontal and vertical separately*
 
 **2. Perfect Diagonals**  - An extremely rare occurrence where the player press two or more adjacent directions at the exact same time, making it impossible to predict their intention or correct them.
+* **Favor None** - Sends no input
 * **Favor Horizontal** - Only lets the horizontal inputs through, zeroing the vertical movement.
 * **Favor Vertical** - Only lets the vertical inputs through, zeroing the horizontal movement.
 
