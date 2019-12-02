@@ -45,4 +45,4 @@ Enhanced4Way provides the core developer how certain inputs should be handled. T
 
 For users, you cannot use this unless the developer of the core implements it.
 
-For developers, it's as easy as adding a new status user OSD option and routing your inputs. Please check the github for more details: _[LINK NOT READY]_
+For developers, it's as easy as adding a new status user OSD option and routing your inputs. Please check its github repo for more details: _[LINK NOT READY]_
