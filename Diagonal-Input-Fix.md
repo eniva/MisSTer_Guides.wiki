@@ -13,7 +13,7 @@ There are three ways to fix this problem. They are mostly personal preference so
 * **Disabled** - Does not do anything. Unpredictable outcome.
 * **Change Direction** - Otherwise known as "Prediction", when diagonal input is received, it assumes the new direction is intended so the direction that was pressed later than the earlier direction is processed. This is the most preferred way and recommended for most systems.
 * **Stay On Course** - The often called "Correction" is a way to respect the earlier direction and correct it to stay on course while ignoring the new direction in the diagonal input.
-* **Ignore Both** - This "Clear" option assumes the diagonal input is an error, and both input must be stopped to prevent any potential disasters. Some prefer this for games like Tetris.
+* **No Movement** - This "Clear" option assumes the diagonal input is an error, and both input must be stopped to prevent any potential disasters. Some prefer this for games like Tetris.
 
 ## F.A.Q.
 
