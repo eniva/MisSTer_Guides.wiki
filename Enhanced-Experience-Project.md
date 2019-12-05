@@ -15,6 +15,6 @@ Come and join the awesome MiSTer community and experience the best system for yo
 * OSD integration for Turbo USB 
 * Controller-specific overrides for Turbo USB
 
-# What enhancements brought to MiSTer so far?
+# Enhancements brought to MiSTer so far
 * Turbo USB Polling Rate
 * Autosave for the NeoGeo core
