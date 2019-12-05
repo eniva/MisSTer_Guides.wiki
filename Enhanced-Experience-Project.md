@@ -3,3 +3,13 @@
 </p>
 
 The **MiSTer Enhanced Experience project** is aimed at improving MiSTer experience.
+Come and join the awesome MiSTer community and experience the best system for your retro-gaming! 
+
+# Active Projects
+* 4-Way-Only control improvements for modern controllers
+* High score support for the arcade systems
+* OSD integration for Turbo USB 
+
+# What enhancements did the project bring to MiSTer so far?
+* Turbo USB Polling Rate
+* Autosave for the NeoGeo core
