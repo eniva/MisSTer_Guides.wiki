@@ -6,11 +6,10 @@ Index
 Setup
 * [File Transfer](https://github.com/eniva/MisSTer_Guides/wiki/File-Transfer-&-Management)
 
-Development
+Enhanced Experience
+* [About This Project](https://github.com/eniva/MisSTer_Guides/wiki/Enhanced-Experience-Project)
 * [Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
+* [Overlock USB Controllers](https://github.com/eniva/MisSTer_Guides/wiki/Overclock-USB-Controllers-Polling-Rate)
 
 Fixes
 * [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
-
-Hidden Magic
-* [Overlock USB Controllers](https://github.com/eniva/MisSTer_Guides/wiki/Overclock-USB-Controllers-Polling-Rate)
