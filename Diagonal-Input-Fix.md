@@ -1,19 +1,29 @@
-# Enhanced4Way Module for 4-way systems
+# Enhanced4Way Module for 2-way or 4-way systems
 
 Many old systems like the arcade Pacman and Donkey Kong were designed with only 4-way (up down left right) inputs in mind. Diagonal inputs did not exist on their systems so they never had to decide how they should be processed.
 
 When they are played on any controllers that can have diagonal inputs (i.e. all controllers that's not a 4-way-only joystick), they behave in an unpredictable manner, causing missed or wrong inputs.
 
-_**This should **NEVER** be used on systems that were not 4-way only.**_
+_**This should **NEVER** be used on systems that were not 2-way/4-way only.**_
 
 ## User Options
 
 There are three ways to fix this problem. They are mostly personal preference so cores using this can provide a user option on the OSD.
 
-* **Disabled** - Does not do anything. Unpredictable outcome.
+
+**All Systems**
+* **None** - Does not do anything. Unpredictable outcome.
+* **Vertical** - Always forces* to vertical directions.
+* **Horizontal** - Always forces* to horizontal directions.
+* **Stop** - This "Clear" option assumes the diagonal input is an error, and both input must be stopped to prevent any potential disasters. Some prefer this for games like Tetris.
+
+**4-Way-Only**
 * **Change Direction** - Otherwise known as "Prediction", when diagonal input is received, it assumes the new direction is intended so the direction that was pressed later than the earlier direction is processed. This is the most preferred way and recommended for most systems.
-* **Stay On Course** - The often called "Correction" is a way to respect the earlier direction and correct it to stay on course while ignoring the new direction in the diagonal input.
-* **No Movement** - This "Clear" option assumes the diagonal input is an error, and both input must be stopped to prevent any potential disasters. Some prefer this for games like Tetris.
+* **Keep Direction** - The often called "Correction" is a way to respect the earlier direction and correct it to stay on course while ignoring the new direction in the diagonal input.
+
+**Forcing into one direction like this cannot prevent any movements if the opposing movement was pressed first (as we cannot predict future). It still prevents the other direction being pressed further.*
+
+**2-Way-Only systems will only have one over the other.*
 
 ## F.A.Q.
 
