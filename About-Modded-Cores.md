@@ -8,6 +8,10 @@ These cores will have "_Enex_" (**En**hanced **Ex**perience) in their names so t
 
 **Here are changes of the modded cores:**
 
-### Arcade Cores
+## How to get them
+
+You can check out the release folder in the repos listed on the side menu, and grab the latest **`<corename>_Enex_<date>`.rbf** file.
+
+## Arcade Cores
 
 - [Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
