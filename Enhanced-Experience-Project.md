@@ -16,9 +16,9 @@ The changes will only be added to the modded cores here, and it won't be added t
 * Controller-specific overrides for Turbo USB
 * Turbo USB for the remaining Bluetooth controllers (using BT driver)
 
-# Enhancements brought to the modded cores so far
+# Enhancements brought to the modded cores
 * 4-Way-Only control improvements for modern controllers
 
-# Enhancements brought to MiSTer so far
+# Enhancements brought to MiSTer
 * Turbo USB Polling Rate
 * Autosave for the NeoGeo core
