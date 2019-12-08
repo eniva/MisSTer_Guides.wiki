@@ -11,19 +11,18 @@ _**This should **NEVER** be used on systems that were not 2-way/4-way only.**_
 There are three ways to fix this problem. They are mostly personal preference so cores using this can provide a user option on the OSD.
 
 
-**All Systems**
+**4-Way-Only**
 * **None** - Does not do anything. Unpredictable outcome.
+* **Change Direction** - Otherwise known as "Prediction", when diagonal input is received, it assumes the new direction is intended so the direction that was pressed later than the earlier direction is processed. This is the most preferred way and recommended for most systems.
+* **Keep Direction** - The often called "Correction" is a way to respect the earlier direction and correct it to stay on course while ignoring the new direction in the diagonal input.
 * **Vertical** - Always forces* to vertical directions.
 * **Horizontal** - Always forces* to horizontal directions.
 * **Stop** - This "Clear" option assumes the diagonal input is an error, and both input must be stopped to prevent any potential disasters. Some prefer this for games like Tetris.
 
-**4-Way-Only**
-* **Change Direction** - Otherwise known as "Prediction", when diagonal input is received, it assumes the new direction is intended so the direction that was pressed later than the earlier direction is processed. This is the most preferred way and recommended for most systems.
-* **Keep Direction** - The often called "Correction" is a way to respect the earlier direction and correct it to stay on course while ignoring the new direction in the diagonal input.
 
 **Forcing into one direction like this cannot prevent any movements if the opposing movement was pressed first (as we cannot predict future). It still prevents the other direction being pressed further.*
 
-**2-Way-Only systems will only have one over the other.*
+**2-Way-Only systems do not need User Options.**
 
 ## F.A.Q.
 
