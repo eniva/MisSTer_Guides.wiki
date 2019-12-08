@@ -3,14 +3,16 @@
 </p>
 
 The **MiSTer Enhanced Experience project** is aimed at improving MiSTer experience.
-Come and join the awesome MiSTer community and experience the best system for your retro-gaming! 
+Come and join the awesome MiSTer community and experience the best system for your retro-gaming!
+
+The changes will only be added to the modded cores here, and it won't be added to the main repo.
 
 # Active Development
-* 4-Way-Only control improvements for modern controllers
 * Arcade cores rework for the latest MiSTer framework
+* High score support for the arcade systems
 
 # Upcoming Development
-* High score support for the arcade systems
+* 4-Way-Only control improvements for modern controllers
 * OSD integration for Turbo USB 
 * Controller-specific overrides for Turbo USB
 * Turbo USB for the remaining Bluetooth controllers (using BT driver)
