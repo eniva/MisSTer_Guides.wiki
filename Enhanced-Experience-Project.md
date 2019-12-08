@@ -5,14 +5,14 @@
 The **MiSTer Enhanced Experience project** is aimed at improving MiSTer experience.
 Come and join the awesome MiSTer community and experience the best system for your retro-gaming!
 
-The changes will only be added to the modded cores here, and it won't be added to the main repo.
+The changes will only be added to the modded cores here, so **it will not be added to the main MiSTer repo**. This project is not part of the main MiSTer development.
 
 # Active Development
-* Arcade cores rework for the latest MiSTer framework
 * High score support for the arcade systems
+* Arcade core updates for the latest MiSTer framework
 
 # Upcoming Development
-* True Autosave (triggers writes automatically) with LED and OSD icon indicator to display writing activity. Performs automatic backup in case of corruption. It will batch writes if they would perform too often.
+* OSD icon indicator for successful save.
 * OSD integration for Turbo USB 
 * Controller-specific overrides for Turbo USB
 * Turbo USB for the remaining Bluetooth controllers (using BT driver)
