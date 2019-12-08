@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/DklV94U.png" width="400px" alt="MiSTer Enhanced Experience Logo">
 </p>
 
-The **MiSTer Enhanced Experience project** is aimed at improving MiSTer experience.
+The **MiSTer Enhanced Experience project** is aimed at improving the MiSTer experience.
 Come and join the awesome MiSTer community and experience the best system for your retro-gaming!
 
 The changes will only be added to the modded cores here, so **it will not be added to the main MiSTer repo**. This project is not part of the main MiSTer development.
@@ -20,6 +20,6 @@ The changes will only be added to the modded cores here, so **it will not be add
 # Enhancements brought to the modded cores
 * 4-Way-Only control improvements for modern controllers
 
-# Enhancements brought to MiSTer
+# Enhancements brought to MiSTer (pre-project)
 * Turbo USB Polling Rate
 * Autosave for the NeoGeo core
