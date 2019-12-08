@@ -10,6 +10,9 @@ The changes will only be added to the modded cores here. **They will no longer b
 # Active Development
 * [High score support for the arcade systems](https://github.com/eniva/fpga-hiscore)
 
+# Active Research
+* Fix to handle controller button presses better on OSD menus. This will help prevent unintended double presses.
+
 # Upcoming Development
 * OSD icon indicator for saving or successful saves.
 * OSD integration for Turbo USB 
