@@ -8,7 +8,7 @@ Come and join the awesome MiSTer community and experience the best system for yo
 The changes will only be added to the modded cores here. **They will no longer be added to the main MiSTer repo**. This project is not part of the main MiSTer development.
 
 # Active Development
-* High score support for the arcade systems
+* [High score support for the arcade systems](https://github.com/eniva/fpga-hiscore)
 * Arcade core updates for the latest MiSTer framework
 
 # Upcoming Development
