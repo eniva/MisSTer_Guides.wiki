@@ -9,7 +9,6 @@ The changes will only be added to the modded cores here. **They will no longer b
 
 # Active Development
 * [High score support for the arcade systems](https://github.com/eniva/fpga-hiscore)
-* Arcade core updates for the latest MiSTer framework
 
 # Upcoming Development
 * OSD icon indicator for saving or successful saves.
