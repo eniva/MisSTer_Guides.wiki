@@ -1,6 +1,6 @@
 ## Features
 
-- [Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
+- [Better 4-Way Handling and SOCD & Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
 
 ## Download
 
