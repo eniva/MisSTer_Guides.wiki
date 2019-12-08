@@ -8,7 +8,7 @@ Setup
 
 Enhanced Experience
 * [About This Project](https://github.com/eniva/MisSTer_Guides/wiki/Enhanced-Experience-Project)
-* [Diagonal Input Fix](https://github.com/eniva/MisSTer_Guides/wiki/Diagonal-Input-Fix)
+* [4-Way & SOCD Fix](https://github.com/eniva/MisSTer_Guides/wiki/Better-Input-Handling-and-SOCD-&-Diagonal-Direction-Fix)
 * [Overlock USB Controllers](https://github.com/eniva/MisSTer_Guides/wiki/Overclock-USB-Controllers-Polling-Rate)
 
 Fixes
