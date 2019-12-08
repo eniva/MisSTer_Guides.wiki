@@ -16,4 +16,4 @@ Fixes
 
 Modded Cores
 * [About these cores](https://github.com/eniva/MisSTer_Guides/wiki/About-Modded-Cores)
-* [Ms. Pacman](https://github.com/eniva/Arcade-MsPacman_MiSTer)
+* [4-Way Joystick Arcades](https://github.com/eniva/MisSTer_Guides/wiki/4-Way-Joystick-Arcades)
