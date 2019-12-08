@@ -12,10 +12,12 @@ The changes will only be added to the modded cores here, and it won't be added t
 * High score support for the arcade systems
 
 # Upcoming Development
-* 4-Way-Only control improvements for modern controllers
 * OSD integration for Turbo USB 
 * Controller-specific overrides for Turbo USB
 * Turbo USB for the remaining Bluetooth controllers (using BT driver)
+
+# Enhancements brought to the modded cores so far
+* 4-Way-Only control improvements for modern controllers
 
 # Enhancements brought to MiSTer so far
 * Turbo USB Polling Rate
