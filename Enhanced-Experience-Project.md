@@ -12,6 +12,7 @@ The changes will only be added to the modded cores here, and it won't be added t
 * High score support for the arcade systems
 
 # Upcoming Development
+* True Autosave (triggers writes automatically) with LED and OSD icon indicator to display writing activity. Performs automatic backup in case of corruption. It will batch writes if they would perform too often.
 * OSD integration for Turbo USB 
 * Controller-specific overrides for Turbo USB
 * Turbo USB for the remaining Bluetooth controllers (using BT driver)
