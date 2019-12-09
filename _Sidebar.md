@@ -15,5 +15,5 @@ Fixes
 * [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
 
 Enex Releases
-* [About these releases](https://github.com/eniva/MisSTer_Guides/wiki/About-Modded-Cores)
+* [About Enex releases](https://github.com/eniva/MisSTer_Guides/wiki/About-Enex-Releases)
 * [4-Way Joystick Arcades](https://github.com/eniva/MisSTer_Guides/wiki/4-Way-Joystick-Arcades)
