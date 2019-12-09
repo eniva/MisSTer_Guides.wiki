@@ -2,7 +2,7 @@
 Modified MiSTer binary to provide an Enhanced Experience.
 
 ## Features
-- Fix double presses on OSD
+- Ignores accidental double presses (repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
 - Latest changes from the main repo [2019/12/09]
 
 ## Upcoming Features
