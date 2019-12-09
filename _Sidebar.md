@@ -11,10 +11,10 @@ Enhanced Experience
 * [4-Way & SOCD Fix](https://github.com/eniva/MisSTer_Guides/wiki/Better-Input-Handling-and-SOCD-&-Diagonal-Direction-Fix)
 * [Overlock USB Controllers](https://github.com/eniva/MisSTer_Guides/wiki/Overclock-USB-Controllers-Polling-Rate)
 
-Fixes
-* [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
-
 Enex Releases
 * [About Enex releases](https://github.com/eniva/MisSTer_Guides/wiki/About-Enex-Releases)
 * [MiSTer_Enex](https://github.com/eniva/MisSTer_Guides/wiki/MiSTer_Enex)
 * [4-Way Joystick Arcades](https://github.com/eniva/MisSTer_Guides/wiki/4-Way-Joystick-Arcades)
+
+Fixes
+* [Neo Geo Red Warning Fix](https://github.com/eniva/MisSTer_Guides/wiki/NeoGeo-Red-Warning-Fix)
