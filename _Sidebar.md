@@ -16,4 +16,5 @@ Fixes
 
 Enex Releases
 * [About Enex releases](https://github.com/eniva/MisSTer_Guides/wiki/About-Enex-Releases)
+* [MiSTer_Enex](https://github.com/eniva/MisSTer_Guides/wiki/MiSTer_Enex)
 * [4-Way Joystick Arcades](https://github.com/eniva/MisSTer_Guides/wiki/4-Way-Joystick-Arcades)
