@@ -1,5 +1,5 @@
 ## MiSTer_Enex
-Modified MiSTer binary to provide an Enhanced Experience.
+Modified MiSTer binary to provide an Enhanced Experience, giving the user more optional power to configure their MiSTer further.
 
 ## Features
 - **Ignores accidental double presses** (repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
