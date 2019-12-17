@@ -22,3 +22,10 @@ osd_skiplines=8        ; Number of lines to jump with Left/PageUp/Right/PageDown
 
 ## Download
 - [Latest Mister_Enex](https://github.com/eniva/MisSTer_Guides/raw/master/releases/MiSTer)
+
+
+## Installation
+1. Go to the root of your MicroSD (/media/fat/).
+2. Rename your current "MiSTer" file to "MiSTer.old".
+3. Drop the new MiSTer Enex binary file (MiSTer) into the same location (/media/fat).
+4. Reboot MiSTer and you're done!
