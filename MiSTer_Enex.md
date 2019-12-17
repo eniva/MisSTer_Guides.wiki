@@ -6,7 +6,15 @@ Modified MiSTer binary to provide an Enhanced Experience.
 - Latest changes from the main repo [2019/12/17]
 
 ## Additional Options (MiSTer.ini)
-- **OSD_SKIPLINES**. Sets how many lines to travel with Left/PageUp or Right/PageDown buttons while browsing lists (e.g. ROM/cheat lists) on OSD. Set 0 for default behavior (left always sets to first item and right always sets to the last item).
+If you're coming from the main MiSTer binary for the first time, you have to add these to your configuration file (MiSTer.ini).
+```
+osd_skiplines=8        ; Sets how many lines to travel with Left/PageUp or Right/PageDown.
+                       ; while browsing lists (e.g. ROM/cheat lists) on OSD.
+                       ; 0 = default (left always sets to first item and right always sets to the last item).
+                       ; 8 = Suggested value
+```
+
+
 
 ## Upcoming Features
 - Saving indicator
