@@ -10,7 +10,7 @@ If you're coming from the main MiSTer binary for the first time, you have to add
 ```
 osd_skiplines=8        ; Sets how many lines to travel with Left/PageUp or Right/PageDown.
                        ; while browsing lists (e.g. ROM/cheat lists) on OSD.
-                       ; 0 = default (left always sets to first item and right always sets to the last item).
+                       ; 0 = default (left = first item, right = last item).
                        ; 8 = Suggested value
 ```
 
