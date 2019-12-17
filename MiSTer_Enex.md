@@ -8,7 +8,7 @@ Modified MiSTer binary to provide an Enhanced Experience.
 ## Additional Options (MiSTer.ini)
 If you're coming from the main MiSTer binary for the first time, you have to add these to your configuration file (MiSTer.ini).
 ```
-osd_skiplines=8        ; How many lines to travel with Left/PageUp/Right/PageDown.
+osd_skiplines=8        ; # of Lines to jump with Left/PageUp/Right/PageDown.
                        ; while browsing lists (e.g. ROM/cheat list) on OSD.
                        ; 0 = default (left = first item, right = last item).
                        ; 8 = Suggested value
