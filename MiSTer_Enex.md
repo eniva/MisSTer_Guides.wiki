@@ -8,17 +8,23 @@ Modified MiSTer binary to provide an Enhanced Experience, giving the user more o
 ## Additional Options (MiSTer.ini)
 If you're coming from the main MiSTer binary for the first time, you have to add these to your configuration file (MiSTer.ini).
 ```
-osd_skiplines=8        ; Number of lines to jump with Left/PageUp/Right/PageDown.
+osd_skiplines=8        ; Number of lines to jump with Left/PageUp/Right/PageDown
                        ; while browsing lists (e.g. ROM/cheat list) on OSD.
                        ; 0 = default (left = first item, right = last item).
                        ; 8 = Suggested value
+
+osd_color=4            ; OSD color. Only compatible with modded (Enex) cores.
+                       ; 0 = default (red)     1 = green
+                       ; 2 = blue              3 = white
+                       ; 4 = black
+                       ; 5 = OSD_CUSTOM_TXT. Requires OSD_CUSTOM_TXT file
+                       ; placed under "Enex" folder in the root.
 ```
 
 
 
 ## Upcoming Features
 - Saving indicator
-- **OSD_COLOR**. Specify the color of your OSD. You must use Enex cores for this to apply to core OSDs.
 
 ## Download
 - [Latest Mister_Enex](https://github.com/eniva/MisSTer_Guides/raw/master/releases/MiSTer)
