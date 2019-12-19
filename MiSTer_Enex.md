@@ -17,8 +17,8 @@ osd_color=4            ; OSD color. Only compatible with modded (Enex) cores.
                        ; 0 = default (red)     1 = green
                        ; 2 = blue              3 = white
                        ; 4 = black
-                       ; 5 = OSD_CUSTOM_TXT. Requires OSD_CUSTOM_TXT file
-                       ; placed under "Enex" folder in the root.
+                       ; 5 = OSD_CUSTOM_TXT. Requires OSD_CUSTOM_TXT file placed
+                       ; under "Enex" folder in the root. *Not supported yet*
 ```
 
 
