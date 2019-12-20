@@ -51,7 +51,7 @@ You must reboot MiSTer for changes to take effect.
 
 ### Double-Input issues
 With this setting, it's possible OSD will now start responding to faster inputs (such as double input). There is a MiSTer_Enex binary that you can download to avoid this.
-Simply rename the file "MiSTer" in your MicroSD root to something else (because it won't let you delete it first), grab the [MiSter_Enex binary from here](https://github.com/eniva/MisSTer_Guides/wiki/MiSTer_Enex) and just drop it in the same root. You can delete the old renamed MiSTer binary.
+Simply rename the file "MiSTer" in your MicroSD root to something else (because it won't let you delete it first), grab the [MiSter_Enex binary from here](https://github.com/eniva/MisSTer_Guides/wiki/MiSTer_Enex). This binary does more than fixing doulbe-inputs. The link has full list of features.
 MiSter_Enex is actively being maintained. To see what version from the main it is based on, just check on the dates on that download page.
 
 ### How to identify which controller isn't working at the fastest polling
