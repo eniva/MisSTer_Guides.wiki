@@ -5,7 +5,7 @@ Index
 
 Setup & Info
 * [File Transfer](https://github.com/eniva/MisSTer_Guides/wiki/File-Transfer-&-Management)
-* [USB Controller Latency Ranking](https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking)
+* [USB Controllers Ranking](https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking)
 
 Enhanced Experience
 * [About This Project](https://github.com/eniva/MisSTer_Guides/wiki/Enhanced-Experience-(Enex)-Project)
