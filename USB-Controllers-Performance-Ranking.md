@@ -29,4 +29,4 @@ If you have new data that's not on here, please open a request: https://github.c
 
 - All data should be available for the table.
 
-- It must be tested with the (NES_Input_Lag_Test)[https://github.com/eniva/MisSTer_Guides/blob/master/uploads/NES_Lag_Tester.rbf].
+- It must be tested with the [NES_Input_Lag_Test](https://github.com/eniva/MisSTer_Guides/blob/master/uploads/NES_Lag_Tester.rbf).
