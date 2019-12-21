@@ -4,7 +4,7 @@ They are fairly credible, although wireless performance such as Bluetooth can re
 ## Performance Ranking
 Sorted by fastest on average (ms):
 
-|Vendor| Controller| Mode | Avg. (ms)| Min. (ms)  | Max. (ms)  | Source | Tester
+|Vendor| Controller<br>(variant)| Mode | Avg. (ms)| Min. (ms)  | Max. (ms)  | Source | Tester
 | ------------- | :-------------: |:-------------:|-----:| -----:| -----:|:-------------:|:-------------:|
 | 8bitdo |**SFC30** <br>(1st Rev.) | USB Wired |0.84 | 0.32 | 0.34|[Graph](https://i.imgur.com/X1iS5VV.png)|James-F|
 | 8bitdo | **M30** <br>(Mini&Switch) | USB Wired |1.05 | 0.47 | 1.62|[Graph](https://i.imgur.com/OIU7qqa.png)|jorge_|
