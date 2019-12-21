@@ -23,6 +23,8 @@ If you have new data that's not on here, please open a request: https://github.c
 
 - Test Method should be explained in detail.
 
+- Must use the 1ms polling setting.
+
 - Number of Samples must be 1000 minimum.
 
 - All data should be available for the table.
