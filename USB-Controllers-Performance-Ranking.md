@@ -33,15 +33,15 @@ If you have new data that's not on here, please open a request: https://github.c
 
 ## Sources
 
-|Vendor| Controller<br>(variant) | Mode| Source | Tester
+|Vendor| Controller (variant) | Mode| Source | Tester
 | ------------- | :-------------: |:-------------:|:-------------:|:-------------:|
 | 8bitdo |**SFC30** <br>(1st Rev.) | USB Wired |[Graph](https://i.imgur.com/X1iS5VV.png)|James-F|
-| 8bitdo | **M30** <br>(Mini&Switch) | USB Wired |[Graph](https://i.imgur.com/OIU7qqa.png)|jorge_|
+| 8bitdo | **M30** <br>(Genesis Mini & Switch) | USB Wired |[Graph](https://i.imgur.com/OIU7qqa.png)|jorge_|
 | bootsector | **LLOAD** | USB Wired |[Graph](https://i.imgur.com/BGzjPrG.png)|jorge_|
 | Sony | **DualShock 4** <br>(2nd Rev.) | USB Wired |[Graph](https://i.imgur.com/H0QCDZr.png)|James-F|
 | 8bitdo | **SFC30** <br>(1st Rev.) | Bluetooth | [Graph](https://i.imgur.com/l8JUMZa.png)|James-F|
 | 8bitdo | **M30** <br>(Bluetooth) | USB Wired |[Graph](https://i.imgur.com/3rfZmEe.png)|jorge_|
 | Sony  |**DualShock 4** <br>(2nd Rev.) | Bluetooth|[Graph](https://i.imgur.com/FyxE4bS.png)|James-F|
-| 8bitdo | **M30** <br>(Mini&Switch) | USB Wireless|[Graph](https://i.imgur.com/1xXWxtB.png)|jorge_|
+| 8bitdo | **M30** <br>(Genesis Mini & Switch) | USB Wireless|[Graph](https://i.imgur.com/1xXWxtB.png)|jorge_|
 | 8bitdo | **M30** <br>(Bluetooth) | Bluetooth |[Graph](https://i.imgur.com/aZwPtiS.png)|James-F|
 | Retrolink | **Saturn Classic** | USB Wired |[Graph](https://i.imgur.com/QdO2TWd.png)|James-F|
