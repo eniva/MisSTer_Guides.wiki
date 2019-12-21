@@ -13,7 +13,7 @@ Sorted by fastest on average (ms):
 | 8bitdo | **SFC30** <br>(1st Rev.) | Bluetooth |5.54 | 3.49 | 9.41|[Graph](https://i.imgur.com/l8JUMZa.png)|James-F|
 | 8bitdo | **M30** <br>(Bluetooth) | USB Wired | 5.74 | 0.32 | 11.10|[Graph](https://i.imgur.com/3rfZmEe.png)|jorge_|
 | Sony  |**DualShock 4** <br>(2nd Rev.) | Bluetooth  | 6.71 | 3.50 | 16.93|[Graph](https://i.imgur.com/FyxE4bS.png)|James-F|
-| 8bitdo | **M30** <br>(Mini & Switch) | USB Wireless|10.80 | 2.96 | 20.08|[Graph](https://i.imgur.com/1xXWxtB.png)|jorge_|
+| 8bitdo | **M30** <br>(Mini&Switch) | USB Wireless|10.80 | 2.96 | 20.08|[Graph](https://i.imgur.com/1xXWxtB.png)|jorge_|
 | 8bitdo | **M30** <br>(Bluetooth) | Bluetooth  | 11.02 | 4.28 | 16.21|[Graph](https://i.imgur.com/aZwPtiS.png)|James-F|
 | Retrolink | **Saturn Classic** | USB Wired  | 11.59 | 0.52 | 22.68 |[Graph](https://i.imgur.com/QdO2TWd.png)|James-F|
 
