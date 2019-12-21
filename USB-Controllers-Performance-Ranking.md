@@ -7,7 +7,7 @@ Sorted by fastest on average (ms):
 |Vendor| Controller (variant)| Mode | Avg. (ms)| Min. (ms)  | Max. (ms)  |
 | ------------- | :-------------: |:-------------:|-----:| -----:| -----:|
 | 8bitdo |**SFC30** <br>(1st Rev.) | USB Wired | [**0.84**](https://i.imgur.com/X1iS5VV.png) | 0.32 | 0.34|
-| 8bitdo | **M30** (Mini&Switch) | USB Wired |[**1.05**](https://i.imgur.com/OIU7qqa.png) | 0.47 | 1.62|
+| 8bitdo | **M30** <br>(Genesis Mini & Switch) | USB Wired |[**1.05**](https://i.imgur.com/OIU7qqa.png) | 0.47 | 1.62|
 | bootsector | **LLOAD** | USB Wired | [**1.67**](https://i.imgur.com/BGzjPrG.png)| 1.18 | 2.18|
 | Sony | **DualShock 4** <br>(2nd Rev.) | USB Wired | [**3.56**](https://i.imgur.com/H0QCDZr.png) | 3.03 | 4.08|
 | 8bitdo | **SFC30** <br>(1st Rev.) | Bluetooth | [**5.54**](https://i.imgur.com/l8JUMZa.png) | 3.49 | 9.41|
