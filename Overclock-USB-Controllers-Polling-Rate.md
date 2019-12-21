@@ -6,6 +6,8 @@ Here's a well-sampled test result of default polling vs. overclocked polling:
 ![](https://cdn.discordapp.com/attachments/497145588446396416/646923923614859304/Standard_vs_1ms_polling.png)
 _(test and graph provided by jorge)_
 
+For more results: https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking
+
 The changes to make this possible has been accepted in the official repo of MiSTer, but the build hasn't hit the release so you need the beta build: 
 
 [[DOWNLOAD]](https://cdn.discordapp.com/attachments/626056221786374154/647217506611625994/zImage_pollingrateawesomeness2.zip)
