@@ -3,8 +3,9 @@ Index
 * [MiSTer official repo](https://github.com/MiSTer-devel)
 * [MiSTer Wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki)
 
-Setup
+Setup & Info
 * [File Transfer](https://github.com/eniva/MisSTer_Guides/wiki/File-Transfer-&-Management)
+* [USB Controller Latency Ranking](https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking)
 
 Enhanced Experience
 * [About This Project](https://github.com/eniva/MisSTer_Guides/wiki/Enhanced-Experience-(Enex)-Project)
