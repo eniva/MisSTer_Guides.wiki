@@ -1,4 +1,4 @@
-There are community-tested results on controllers with overclocked USB polling.
+There are community-tested results on controllers with **overclocked USB polling of 1ms**.
 They are fairly credible, although wireless performance such as Bluetooth can really vary user to user.
 
 ## Performance Ranking
