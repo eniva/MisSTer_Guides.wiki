@@ -22,9 +22,9 @@ osd_color=4            ; OSD color. Only compatible with modded (Enex) cores.
                        ; under "Enex" folder in the root. *Next Update*
 
 profiles=n1,n2,...     ; List of profiles separated by comma.
-                       ; A profile is a unique set of "MiSTer.ini" 
-                       ; settings you can use and switch to on the fly.
-                       ; e.g. "n1" = "n1.ini" inside "Enex/profiles" folder.
+                       ; A profile is a unique set of "MiSTer.ini" settings 
+                       ; you can use and switch to on the fly.
+                       ; e.g. "n1" = "MiSTer.ini" inside "Enex/profiles/n1" folder.
                        ; *Not supported yet*
 ```
 
