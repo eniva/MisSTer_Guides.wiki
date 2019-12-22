@@ -8,6 +8,7 @@ Modified MiSTer binary to provide an Enhanced Experience, giving the user more o
 
 ## Additional Options (MiSTer.ini)
 If you're coming from the main MiSTer binary for the first time, you have to add these to your configuration file (MiSTer.ini).
+Some of these options are not available yet as they are posted here for documentation purposes first. If the options are here, they are now being developed/tested in private builds.
 ```
 osd_btn_interval=100   ; Milliseconds (ms) to wait until the same button press
                        ; is registered to avoid double inputs on OSD.
