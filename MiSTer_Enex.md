@@ -19,7 +19,13 @@ osd_color=4            ; OSD color. Only compatible with modded (Enex) cores.
                        ; 2 = blue              3 = white
                        ; 4 = black
                        ; 5 = OSD_CUSTOM_TXT. Requires OSD_CUSTOM_TXT file placed
-                       ; under "Enex" folder in the root. *Not supported yet*
+                       ; under "Enex" folder in the root. *Next Update*
+
+profiles=n1,n2,...     ; List of profiles separated by comma.
+                       ; A profile is a unique set of "MiSTer.ini" 
+                       ; settings you can use and switch to on the fly.
+                       ; e.g. "n1" = "n1.ini" inside "Enex/profiles" folder.
+                       ; *Not supported yet*
 ```
 
 
