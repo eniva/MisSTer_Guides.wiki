@@ -30,7 +30,8 @@ profiles=n1,n2,...     ; List of profiles separated by comma.
 
 
 
-## Upcoming Features
+## In Devleopment
+- MiSTer.ini profiles
 - Saving indicator
 
 ## Download
