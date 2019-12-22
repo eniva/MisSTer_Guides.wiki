@@ -3,7 +3,7 @@ Modified MiSTer binary to provide an Enhanced Experience, giving the user more o
 
 ## Features
 - **Latest changes from the main repo [2019/12/19]**
-- **Ignores accidental double presses** (default: repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
+- Ignores accidental double presses (default: repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
 - Additional options listed below.
 
 ## Additional Options (MiSTer.ini)
