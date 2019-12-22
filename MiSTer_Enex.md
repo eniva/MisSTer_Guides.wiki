@@ -2,13 +2,19 @@
 Modified MiSTer binary to provide an Enhanced Experience, giving the user more optional power to configure their MiSTer further.
 
 ## Features
-- **Ignores accidental double presses** (repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
+- **Ignores accidental double presses** (default: repeated strokes within 100ms) on OSD menu select/esc. This has no impact on other buttons or inputs sent to cores.
 - Latest changes from the main repo [2019/12/19]
 - Additional options listed below.
 
 ## Additional Options (MiSTer.ini)
 If you're coming from the main MiSTer binary for the first time, you have to add these to your configuration file (MiSTer.ini).
 ```
+osd_btn_interval=100   ; Milliseconds (ms) to wait until the same button press
+                       ; is registered to avoid double inputs on OSD.
+                       ; Has own timer for menu confirm and cancel actions.
+                       ; Does not apply to other buttons or core inputs.
+                       ; 100 = default in Enex. Suggested value.
+
 osd_skiplines=8        ; Number of lines to jump with Left/PageUp/Right/PageDown
                        ; while browsing lists (e.g. ROM/cheat list) on OSD.
                        ; 0 = default (left = first item, right = last item).
