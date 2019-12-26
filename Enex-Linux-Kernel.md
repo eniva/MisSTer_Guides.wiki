@@ -8,7 +8,13 @@ The builds are designed to add features on top of the mainline, not to branch of
 - Support for Qanba Obsidian joysticks on XInput (PC) mode
 - Support for DualShock 4 Bluetooth overclocking
 
+## Installation
+
+Check out this page: [Overclocking USB controllers](https://github.com/eniva/MisSTer_Guides/wiki/Overclock-USB-Controllers-Polling-Rate/_edit)
+
 ## 2019/12/26 Release
 Enex Linux kernel always contains all changes from the mainline kernel up to the release date specified.
+
+[[DOWNLOAD: u-boot.txt]](https://github.com/eniva/MisSTer_Guides/blob/master/u-boot.txt)
 
 [[DOWNLOAD]](https://github.com/eniva/MisSTer_Guides/raw/master/releases/zImage_dtb)
