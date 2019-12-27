@@ -8,11 +8,7 @@ _(test and graph provided by jorge)_
 
 **For more results, [click here!](https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking)**
 
-The changes to make this possible has been accepted in the official repo of MiSTer, but the build hasn't hit the release so you need the beta build: 
-
 [[DOWNLOAD PAGE]](https://github.com/eniva/MisSTer_Guides/wiki/Enex-Linux-Kernel)
-
-**NOTE: This is an Enex Linux kernel. It will never be pushed to the main repository. This contains all changes from the mainline kernel up to the release date specified above.**
 
 The regular interval for USB controllers is usually 4 ~ 8ms. On this black magic chapter, we will set it to **1ms** for pretty much 99.99% of the controllers out there or **0.125ms** for high/super speed controllers.
 
