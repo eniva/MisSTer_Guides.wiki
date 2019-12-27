@@ -2,13 +2,13 @@ There are community-tested results on controllers with **overclocked USB polling
 They are fairly credible, although wireless performance such as Bluetooth can really vary user to user.
 
 ## Performance Ranking
-**On-Time** indicates how often your input makes it in the same frame (no input lag) on average, in a 60fps game.
+**OnTime** indicates how often your input makes it in the same frame (no input lag) on average, in a 60fps game.
 
 ![](https://i.imgur.com/TN4Mfmb.png)
 
 Sorted by fastest on average (ms):
 
-|Vendor| Controller (variant)| Mode | On-Time | Avg. (ms)| Min. (ms)  | Max. (ms)  |
+|Vendor| Controller (variant)| Mode | OnTime | Avg (ms)| Min (ms)  | Max (ms)  |
 | ------------- | :-------------: |:-------------:|:-------------:|-----:| -----:| -----:|
 | Buffalo | **iBuffalo Classic** | Wired | **95.86%** | [0.69](https://user-images.githubusercontent.com/31185814/71338257-d5f1d680-2557-11ea-9e34-4b66dabc3234.png) | 0.19 | 1.19|
 | 8bitdo |**SFC30** <br>(1st Rev.) | Wired | **94.96%** | [0.84](https://i.imgur.com/X1iS5VV.png) | 0.32 | 1.34|
