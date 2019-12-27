@@ -15,6 +15,8 @@ Check out this page: [Overclocking USB controllers](https://github.com/eniva/Mis
 ## 2019/12/26 Release
 Enex Linux kernel always contains all changes from the mainline kernel up to the release date specified.
 
+You need to download both files.
+
 [[DOWNLOAD: u-boot.txt]](https://github.com/eniva/MisSTer_Guides/blob/master/u-boot.txt)
 
 [[DOWNLOAD]](https://github.com/eniva/MisSTer_Guides/raw/master/releases/zImage_dtb)
