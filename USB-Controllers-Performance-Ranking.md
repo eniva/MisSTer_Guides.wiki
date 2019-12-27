@@ -9,7 +9,7 @@ They are fairly credible, although wireless performance such as Bluetooth can re
 Sorted by fastest on average (ms):
 
 |Vendor| Controller (variant)| Mode | OnTime | Avg (ms)| Min (ms)  | Max (ms)  |
-| ------------- | :-------------: |:-------------:|:-------------:|-----:| -----:| -----:|
+| ------------- | :-------------: |:-------------:|:-------------:|---:| ---:| ---:|
 | Buffalo | **iBuffalo Classic** | Wired | **95.86%** | [0.69](https://user-images.githubusercontent.com/31185814/71338257-d5f1d680-2557-11ea-9e34-4b66dabc3234.png) | 0.19 | 1.19|
 | 8bitdo |**SFC30** <br>(1st Rev.) | Wired | **94.96%** | [0.84](https://i.imgur.com/X1iS5VV.png) | 0.32 | 1.34|
 | 8bitdo | **M30** <br>(Genesis Mini & Switch) | Wired | **93.70%** |[1.05](https://i.imgur.com/OIU7qqa.png) | 0.47 | 1.62|
