@@ -2,7 +2,7 @@ There are community-tested results on controllers with **overclocked USB polling
 They are fairly credible, although wireless performance such as Bluetooth can really vary user to user.
 
 ## Performance Ranking
-**OnTime** indicates how often your input makes it in the same frame (no input lag) on average, in a 60fps game.
+**OnTime** indicates how often your input makes it in the same frame (no input lag) on average, in a 60fps game. The rest will usually make it in the next frame. However, any value that's above 16.66ms (see maximum value for a quick look) will be 2 frames late.
 
 ![](https://i.imgur.com/TN4Mfmb.png)
 
