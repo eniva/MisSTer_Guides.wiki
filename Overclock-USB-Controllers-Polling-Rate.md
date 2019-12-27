@@ -8,15 +8,12 @@ _(test and graph provided by jorge)_
 
 **For more results, [click here!](https://github.com/eniva/MisSTer_Guides/wiki/USB-Controllers-Performance-Ranking)**
 
+## Download the Enex Linux kernel
+
 [[DOWNLOAD PAGE]](https://github.com/eniva/MisSTer_Guides/wiki/Enex-Linux-Kernel)
 
-The regular interval for USB controllers is usually 4 ~ 8ms. On this black magic chapter, we will set it to **1ms** for pretty much 99.99% of the controllers out there or **0.125ms** for high/super speed controllers.
 
-### Download the parameter changer
-
-[[DOWNLOAD: u-boot.txt]](https://github.com/eniva/MisSTer_Guides/blob/master/u-boot.txt)
-
-### Contents of u-boot.txt
+## Contents of u-boot.txt
 `v=loglevel=4 usbhid.jspoll=1 xpad.cpoll=1`
 
 `loglevel` You can set this to 9 to get debugging messages with `dmesg` command via SSH. When you connect your controller, type that command to see what polling rate was applied to your controller.
@@ -38,11 +35,13 @@ The regular interval for USB controllers is usually 4 ~ 8ms. On this black magic
 
 If you put it too high (e.g. 64), a lot of controllers will just work at their default interval.
 
+The regular interval for USB controllers is usually 4 ~ 8ms. On this black magic chapter, we will set it to **1ms** for pretty much 99.99% of the controllers out there or **0.125ms** for high/super speed controllers.
+
 When changing this file, please make sure there is a new empty line. **The file MUST use UNIX ending!**
 
 You must reboot MiSTer for changes to take effect.
 
-### Procedure
+## Procedure
 1. Place **zImage_dtb** & **u-boot.txt** from the zip in your SD card's "**linux**" folder. Full path is "/media/fat/linux".
 2. Reboot your MiSTer.
 3. That's it! Enjoy your improved USB controllers.
