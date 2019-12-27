@@ -17,7 +17,7 @@ Sorted by fastest on average (ms):
 | Sony | **DualShock 4** <br>(2nd Rev.) | Wired | **78.64%** | [**3.56**](https://i.imgur.com/H0QCDZr.png) | 3.03 | 4.08|
 | 8bitdo | **SFC30** <br>(1st Rev.) | BT | **66.76%** | [**5.54**](https://i.imgur.com/l8JUMZa.png) | 3.49 | 9.41|
 | 8bitdo | **M30** <br>(Bluetooth) | Wired | **65.56%** | [**5.74**](https://i.imgur.com/3rfZmEe.png) | 0.32 | 11.10|
-| Sony  |**DualShock 4** <br>(2nd Rev.) | BT 4ms  | **59.74%** | [**6.71**](https://i.imgur.com/FyxE4bS.png) | 3.50 | 16.93|
+| Sony  |**DualShock 4** <br>(2nd Rev.) | BT 4ms  | **59.74%** | [**6.71**](https://i.imgur.com/FyxE4bS.png) | 3.50 | 10.04|
 | 8bitdo | **M30** <br>(Genesis Mini & Switch) | 2.4GHz | **35.20%** | [**10.80**](https://i.imgur.com/1xXWxtB.png) | 2.96 | 20.08|
 | 8bitdo | **M30** <br>(Bluetooth) | BT| **33.88%** | [**11.02**](https://i.imgur.com/aZwPtiS.png) | 4.28 | 16.21|
 | Retrolink | **Saturn Classic** | Wired  | **30.46%** | [**11.59**](https://i.imgur.com/QdO2TWd.png) | 0.52 | 22.68 |
