@@ -14,6 +14,7 @@ Sorted by fastest on average (ms):
 | 8bitdo |**SFC30** <br>(1st Rev.) | Wired | **94.96%** | [0.84](https://i.imgur.com/X1iS5VV.png) | 0.32 | 1.34|
 | 8bitdo | **M30** <br>(Genesis Mini & Switch) | Wired | **93.70%** |[1.05](https://i.imgur.com/OIU7qqa.png) | 0.47 | 1.62|
 | bootsector | **LLOAD** | Wired | **89.98%** | [**1.67**](https://i.imgur.com/BGzjPrG.png)| 1.18 | 2.18|
+| Hori | **Fighting Commander**<br>PS4 | Wired | **89.26%** | [**1.79**](https://i.imgur.com/eDifhXH.png)| 0.53 | 3.15|
 | Sony | **DualShock 4** <br>(2nd Rev.) | Wired | **78.64%** | [**3.56**](https://i.imgur.com/H0QCDZr.png) | 3.03 | 4.08|
 | 8bitdo | **SFC30** <br>(1st Rev.) | BT | **66.76%** | [**5.54**](https://i.imgur.com/l8JUMZa.png) | 3.49 | 9.41|
 | 8bitdo | **M30** <br>(Bluetooth) | Wired | **65.56%** | [**5.74**](https://i.imgur.com/3rfZmEe.png) | 0.32 | 11.10|
@@ -40,6 +41,7 @@ If you have new data that's not on here, please open a request: https://github.c
 
 |Vendor| Controller (variant) | Mode| Source | Tester
 | ------------- | :-------------: |:-------------:|:-------------:|:-------------:|
+| Hori | **Fighting Commander** | USB Wired | [Graph](https://i.imgur.com/eDifhXH.png) |Beatrice|
 | Buffalo | **iBuffalo Classic** | USB Wired | [Graph](https://user-images.githubusercontent.com/31185814/71338257-d5f1d680-2557-11ea-9e34-4b66dabc3234.png) |James-F|
 | 8bitdo |**SFC30** <br>(1st Rev.) | USB Wired |[Graph](https://i.imgur.com/X1iS5VV.png)|James-F|
 | 8bitdo | **M30** <br>(Genesis Mini & Switch) | USB Wired |[Graph](https://i.imgur.com/OIU7qqa.png)|jorge_|
